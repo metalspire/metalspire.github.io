@@ -232,3 +232,7 @@ Nagrane od nowa: f-producent (ex07xTFO6WFt5S65kShk), q-producent-108 (ZlaXk2Jzex
 
 ## Król Popu – zmiana kwestii 124 (19.12.2026)
 Nowy tekst: „Dni Miasta płacą mi więcej za pół godziny występu, niż wam nazbiera się z wydania trzech płyt.” Głos bez zmian (Metal Spire – Król Popu, Nu3Pswr6eWimc3tVsxqv), generacja ZVP5m0wJCdHySW9unrbW, -15 LUFS.
+
+## Piekielny Techniczny – nowy głos (21.12.2026)
+Zaprojektowany głos „Metal Spire – Piekielny Techniczny” (hAef77NsOQ0aAoY7o3Nw): demoniczny, bardzo niski, warczący, drwiący, ze złowieszczym śmiechem (propozycja 3). Zastępuje „Edmund”. eleven_v4, 1 ujęcie, -15 LUFS.
+Nagrane od nowa: f-techniczny (0ND19jLIdFuawoNs9MlA), q-techniczny-127 (jdbpHS8nhu1tB1tMTT7M), q-techniczny-128 (QPlCEXkjwTQ6Xb6RRcPv), q-techniczny-129 (kFuasd22gX1vfulb2JZ4).
