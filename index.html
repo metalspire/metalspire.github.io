@@ -1972,8 +1972,8 @@ async function loadAssets(onProgress){
    ===================================================================== */
 /* v = [wartość zwykła, wartość ulepszona (+)] */
 const CARDS={
-  gig:{name:'GIG – Gitara Elektryczna',cost:2,type:'attack',rare:true,v:[22,28],desc:u=>`Zadaje ${pd(V('gig',u)+gigBonus())} obrażeń falą dźwiękową. Odzyskaj <b>2</b> Decybele.`,
-    async play(u){ statGig(); await gigBlast(); await hitEnemy(gigDmg(V('gig',u)+gigBonus()),{silent:true}); S.gigPlayed=true; gainEnergy(2); }},
+  gig:{name:'GIG – Gitara Elektryczna',cost:2,type:'attack',rare:true,v:[22,28],desc:u=>`Zadaje ${pd(V('gig',u)+gigBonus())} obrażeń falą dźwiękową. Odzyskaj <b>1</b> Decybel.`,
+    async play(u){ statGig(); await gigBlast(); await hitEnemy(gigDmg(V('gig',u)+gigBonus()),{silent:true}); S.gigPlayed=true; gainEnergy(1); }},
   slizg:{name:'Ślizg na Białych Butach',cost:1,type:'skill',v:[8,11],desc:u=>`Daje <b>${V('slizg',u)}</b> Pancerza. Dobierz <b>1</b> kartę.`,
     async play(u){ gainArmor(V('slizg',u)); await drawCards(1); }},
   statyw:{name:'Cios Statywem',cost:1,type:'attack',v:[9,12],desc:u=>`Zadaje ${pd(V('statyw',u))} obrażeń.`,
